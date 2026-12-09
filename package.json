@@ -1,0 +1,20 @@
+{
+  "name": "spotify-copy-top10",
+  "version": "1.0.0",
+  "description": "Spotify Copy - Top 10 Music web application with Node.js, Express, and lightweight Docker setup",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "spotify",
+    "top10",
+    "express",
+    "docker",
+    "nodejs"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
